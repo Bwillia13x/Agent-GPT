@@ -15,7 +15,7 @@ apscheduler = "^3.11.0"
 autogpt-libs = { path = "../autogpt_libs", develop = true }
 bleach = { extras = ["css"], version = "^6.2.0" }
 click = "^8.1.7"
-cryptography = "^43.0"
+cryptography = "^46.0"
 discord-py = "^2.5.2"
 e2b-code-interpreter = "^1.1.1"
 fastapi = "^0.115.12"
@@ -48,10 +48,10 @@ pydantic-settings = "^2.8.1"
 pytest = "^8.3.5"
 pytest-asyncio = "^0.26.0"
 python-dotenv = "^1.1.0"
-python-multipart = "^0.0.20"
+python-multipart = "^0.0.22"
 redis = "^5.2.0"
 replicate = "^1.0.4"
-sentry-sdk = {extras = ["anthropic", "fastapi", "launchdarkly", "openai", "sqlalchemy"], version = "^2.25.1"}
+sentry-sdk = {extras = ["anthropic", "fastapi", "launchdarkly", "openai", "sqlalchemy"], version = "^2.53.0"}
 sqlalchemy = "^2.0.40"
 strenum = "^0.4.9"
 stripe = "^11.5.0"
@@ -76,7 +76,7 @@ poethepoet = "^0.33.1"
 pyright = "^1.1.398"
 pytest-mock = "^3.14.0"
 pytest-watcher = "^0.4.2"
-requests = "^2.32.3"
+requests = "^2.32.4"
 ruff = "^0.11.2"
 # NOTE: please insert new dependencies in their alphabetical location
 
